@@ -28,6 +28,10 @@ Prints do painel executivo em Power BI, extraídos do vídeo de apresentação:
 
 ![Insatisfação e entrega](images/painel-insatisfacao-entrega.jpg)
 
+### Elogios e experiência
+
+![Elogios e experiência](images/painel-elogios.jpg)
+
 ### Evidências e rastreabilidade
 
 ![Evidências e rastreabilidade](images/painel-evidencias.jpg)
