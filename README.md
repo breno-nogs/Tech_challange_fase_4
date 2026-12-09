@@ -9,6 +9,34 @@
 
 ---
 
+
+## Vídeo de apresentação
+
+Assista à apresentação do projeto (10:50):
+
+[Tech Challenge - FIAP — Inteligência da Voz do Cliente (RAG)](https://www.youtube.com/watch?v=a22002EYIAE)
+
+## Painel Power BI
+
+Prints do painel executivo em Power BI, extraídos do vídeo de apresentação:
+
+### Visão geral — Inteligência da Voz do Cliente (RAG)
+
+![Visão geral do painel](images/painel-visao-geral.jpg)
+
+### Insatisfação e entrega
+
+![Insatisfação e entrega](images/painel-insatisfacao-entrega.jpg)
+
+### Evidências e rastreabilidade
+
+![Evidências e rastreabilidade](images/painel-evidencias.jpg)
+
+### Benchmark e abstenção
+
+![Benchmark e abstenção](images/painel-benchmark.jpg)
+
+---
 ## 1. Contexto e problema de negócio
 
 Empresas de comércio eletrônico recebem avaliações com elogios, reclamações e descrições de experiências de compra. Esses comentários contêm informações valiosas, mas a leitura individual de milhares de registros dificulta a identificação de padrões e a obtenção rápida de evidências.
